@@ -1,11 +1,2 @@
 # Generated distribution package
 /sr-tech-report.zip
-
-# Local research materials and tooling outside the Bento template
-/.venv/
-/.~lock.*#
-/inspect_doc.py
-/PPT模板.pptx
-/巡检机器人项目初稿.docx
-/项目任务细分表.docx
-/人员分工/
